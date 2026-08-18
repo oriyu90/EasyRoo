@@ -158,6 +158,12 @@ LM Studio が起動していれば実LLMによるE2E検証まで自動で走り�
 | [docs/開発引き継ぎメモ.md](docs/開発引き継ぎメモ.md) | 開発者向け。踏んだ落とし穴と未解決事項 |
 | [docs/OpenClaw参考_ループ機構_設計レポート.md](docs/OpenClaw参考_ループ機構_設計レポート.md) | ループ機構の調査記録 |
 
+## Webサイト
+
+公式Webサイトのファイルは [`website/`](website/) にあります。
+`main` ブランチでこのフォルダを変更すると、GitHub ActionsからCloudflare Pagesへ自動公開されます。
+公開設定と必要なSecretsは [`website/README.md`](website/README.md) を参照してください。
+
 ---
 
 ## 既知の制約

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EasyRoo — ローカルLLMで動く、Mac向けルーティーンAI</title>
+  <meta name="description" content="EasyRoo（イージールー）は、ローカルLLMとOpenAI互換APIで動くMac向けルーティーンAIアプリ。決めた手順をターミナルやMCPツールで自動実行します。">
+  <meta name="keywords" content="EasyRoo,イージールー,ローカルLLM,ルーティーンAI,macOSアプリ,MCP,タスク自動化,折田悠希,おりたゆうき,Yuki_Orita,github">
+  <meta name="author" content="Yuki Orita">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="EasyRoo">
+  <meta property="og:title" content="EasyRoo — 作業を、ローカルで、習慣にする。">
+  <meta property="og:description" content="ローカルLLMで動く、Mac向けルーティーンAIアプリ。">
+  <meta property="og:image" content="/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f5f1e8">
+  <link rel="canonical" href="/">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"EasyRoo","alternateName":"イージールー","applicationCategory":"ProductivityApplication","operatingSystem":"macOS (Apple Silicon)","softwareVersion":"1.0","license":"https://opensource.org/license/mit","author":{"@type":"Person","name":"Yuki Orita","alternateName":["折田悠希","おりたゆうき","Yuki_Orita"],"url":"https://oriyu90.github.io/official/"},"codeRepository":"https://github.com/oriyu90/EasyRoo","downloadUrl":"https://github.com/oriyu90/EasyRoo/releases/download/v1.0/EasyRoo-1.0.0-arm64.dmg","description":"ローカルLLMとOpenAI互換APIで動く、Mac向けルーティーンAIアプリ。"}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header>
+    <a class="brand" href="#top" aria-label="EasyRoo トップへ"><i aria-hidden="true"><b></b><b></b><b></b></i>EasyRoo</a>
+    <nav aria-label="メインナビゲーション"><a href="#features">特徴</a><a href="#how">使い方</a><a href="#safety">安全設計</a><a href="#maintenance">保守情報</a></nav>
+    <a class="github" href="https://github.com/oriyu90/EasyRoo">GitHub ↗</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> EASYROO V1.0 AVAILABLE</p>
+        <h1>作業を、ローカルで、<em>習慣</em>にする。</h1>
+        <p class="lead">新しいチャットを始めるように手順を書く。<br>あとはEasyRooが、決めた時間に実行します。</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/oriyu90/EasyRoo/releases/download/v1.0/EasyRoo-1.0.0-arm64.dmg">Mac版をダウンロード <span>↓</span></a>
+          <a class="button" href="https://github.com/oriyu90/EasyRoo/releases/tag/v1.0">リリース詳細を見る</a>
+        </div>
+        <small>macOS / Apple Silicon · 約116MB · MIT License</small>
+      </div>
+
+      <div class="app-preview" aria-label="EasyRooの画面イメージ">
+        <div class="window"><span>● ● ●</span><b>EasyRoo</b><em>● ローカル接続</em></div>
+        <div class="app-body">
+          <aside><b>◼ EasyRoo</b><span class="active">▤ ルーティーン</span><span>≡ 実行ログ</span><span>◫ 実測値</span><span>⊞ MCPハブ</span><span>⚙ 設定</span><button>緊急停止</button></aside>
+          <div class="canvas">
+            <div class="canvas-head"><div><small>ROUTINES</small><h2>ルーティーン</h2></div><button>＋ 新しいルーティーン</button></div>
+            <article class="routine"><div><h3>朝のニュース整理</h3><span>有効</span></div><p>重要な話題を集めてメモにまとめる</p><dl><dd>毎週 月–金</dd><dd>08:00</dd><dd>次回 8月19日</dd></dl><footer><button>記憶を見る</button><button>編集</button><button>▶ 今すぐ実行</button></footer></article>
+            <p class="ready"><i></i><span><b>準備はできています</b><br>ローカルLLMとMCPツールに接続済み</span></p>
+          </div>
+        </div>
+        <div class="caption"><span>LOCAL FIRST</span><span>YOUR MAC, YOUR ROUTINE.</span></div>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="製品情報"><div><small>VERSION</small><b>1.0</b></div><div><small>PLATFORM</small><b>macOS arm64</b></div><div><small>RUNTIME DEPS</small><b>Zero</b></div><div><small>LICENSE</small><b>MIT</b></div></section>
+
+    <section class="section" id="features">
+      <div class="section-head"><div><p class="kicker">WHAT IT DOES</p><h2>報告するだけではなく、<br>実際に作業を進める。</h2></div><p>ルーティーンの設計から実行、記録まで。必要な仕組みをひとつのMacアプリにまとめました。</p></div>
+      <div class="feature-grid">
+        <article><span>01</span><h3>いつもの作業を、ルーティーンに</h3><p>目的・手順書・注意書きを書くだけ。手動、一定間隔、毎週、毎月から実行タイミングを選べます。</p></article>
+        <article><span>02</span><h3>手元のLLMで完結</h3><p>LM Studio、Ollama、llama.cppなどのOpenAI互換APIへ接続できます。</p></article>
+        <article><span>03</span><h3>実際に手を動かす</h3><p>ターミナルとMCPツールを使い、調査・整理・ファイル操作を最後まで進めます。</p></article>
+        <article><span>04</span><h3>忘れず、詰め込みすぎない</h3><p>STATE / JOURNALによる長期記憶と、文脈量の予算管理・自動要約を備えています。</p></article>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <p class="kicker">THREE STEPS</p><h2>書く。試す。任せる。</h2>
+      <ol><li><b>1</b><div><h3>手順と注意を書く</h3><p>目的、具体的な手順、してはいけないことを分けて登録します。</p></div></li><li><b>2</b><div><h3>「今すぐ実行」で確認</h3><p>ログを見ながら一度動かし、ツールと作業場所が適切か確かめます。</p></div></li><li><b>3</b><div><h3>スケジュールを有効にする</h3><p>曜日・日・時刻・間隔を決めれば、あとはEasyRooが繰り返します。</p></div></li></ol>
+    </section>
+
+    <section class="safety" id="safety"><div><div><p class="kicker">SAFETY BY DESIGN</p><h2>動かすからこそ、<br>止められる設計を。</h2><p>EasyRooはターミナルを操作します。だから禁止規則、実行範囲、停止手段を最初から中核に置いています。</p></div><dl><div><dt>8カテゴリ</dt><dd>破壊的操作や権限昇格など、50以上の禁止コマンド規則</dd></div><div><dt>3段階</dt><dd>個別停止・スケジュール停止・緊急停止</dd></div><div><dt>信頼先のみ</dt><dd>ネットワーク通信は許可したドメインへ限定</dd></div><div><dt>実行単位</dt><dd>作業場所と使えるツールをルーティーンごとに指定</dd></div></dl></div></section>
+
+    <section class="section maintenance" id="maintenance">
+      <div class="section-head"><div><p class="kicker">MAINTENANCE</p><h2>いまの状態と、<br>保守のための記録。</h2></div><p>公開リポジトリのREADME、設計書、使い方ガイド、開発引き継ぎメモをもとに整理しています。</p></div>
+      <div class="status-grid">
+        <article><h3>現在のステータス <small>● RELEASED</small></h3><dl><div><dt>公開版</dt><dd><b>v1.0</b><small>2026年7月22日公開</small></dd></div><div><dt>検証</dt><dd><b>229項目</b><small>公開時の機能テスト全通過</small></dd></div><div><dt>実行時依存</dt><dd><b>0</b><small>npm dependenciesなし</small></dd></div><div><dt>対応環境</dt><dd><b>Apple Silicon</b><small>macOS / arm64</small></dd></div></dl></article>
+        <article><h3>既知の制約 <small>v1.0</small></h3><ul><li><b>コード署名・公証なし</b>初回は右クリックして「開く」を選びます。</li><li><b>Apple Siliconのみ</b>Intel Mac向けは未検証です。</li><li><b>非ストリーミング表示</b>長い処理では完了まで文字が表示されません。</li><li><b>MCPはToolsのみ</b>Resources / Promptsには未対応です。</li></ul></article>
+      </div>
+      <details><summary>保守する人へ <span>＋</span></summary><p>GUIとCLIはどちらもEngineを単一窓口として使います。実行時依存とレンダラのビルド工程は増やさず、変更後はlintと全テストを通します。</p></details>
+      <details><summary>一次資料 <span>＋</span></summary><p class="doc-links"><a href="https://github.com/oriyu90/EasyRoo/blob/main/docs/%E8%A8%AD%E8%A8%88%E6%9B%B8%E5%85%BC%E4%BB%95%E6%A7%98%E6%9B%B8.md">設計書 兼 仕様書 ↗</a><a href="https://github.com/oriyu90/EasyRoo/blob/main/docs/%E4%BD%BF%E3%81%84%E6%96%B9%E3%82%AC%E3%82%A4%E3%83%89.md">使い方ガイド ↗</a><a href="https://github.com/oriyu90/EasyRoo/blob/main/docs/%E9%96%8B%E7%99%BA%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%8E%E3%83%A1%E3%83%A2.md">開発引き継ぎメモ ↗</a></p></details>
+    </section>
+
+    <section class="cta"><p class="kicker">START SMALL, RUN LOCAL</p><h2>いつもの作業を、<br>次のルーティーンへ。</h2><p>無料・オープンソース。まずは一つの手順から始められます。</p><a class="button primary" href="https://github.com/oriyu90/EasyRoo/releases/download/v1.0/EasyRoo-1.0.0-arm64.dmg">Mac版をダウンロード ↓</a></section>
+  </main>
+
+  <footer class="site-footer"><div><b>EasyRoo</b><span>Local routine AI for macOS.</span></div><nav><a href="https://oriyu90.github.io/official/">開発者公式サイト</a><a href="https://x.com/InovateofRIZI">X</a><a href="https://discord.gg/x7KXhNTD8M">Discord</a><a href="https://github.com/oriyu90/EasyRoo/issues">バグ報告</a></nav><small>MIT License · Copyright © 2026 Yuki Orita</small></footer>
+</body>
+</html>
